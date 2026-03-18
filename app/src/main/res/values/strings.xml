@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Verificador</string>
+    <string-array name="denominaciones">
+        <item>Seleccione</item>
+        <item>Bs. 10</item>
+        <item>Bs. 20</item>
+        <item>Bs. 50</item>
+    </string-array>
+    <string name="tittle_activity_tabla">TablaActivity</string>
+
+</resources>

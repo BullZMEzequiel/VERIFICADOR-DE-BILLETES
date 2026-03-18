@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/txtTituloTabla"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cargando..."
+        android:textSize="18sp"
+        android:textColor="#003366"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="@android:color/white"
+        android:layout_marginBottom="1dp"/>
+
+    <!-- ScrollView HORIZONTAL (para mover las columnas) -->
+    <HorizontalScrollView
+        android:id="@+id/horizontalScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="horizontal">
+
+        <!-- ScrollView VERTICAL (para mover las filas) -->
+        <ScrollView
+            android:id="@+id/scrollViewVertical"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <!-- Encabezado fijo de la tabla -->
+                <TableLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="*"
+                    android:background="@android:color/white">
+
+                    <!-- Fila 1: Títulos de denominaciones -->
+                    <TableRow>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Bs.50"
+                            android:background="#003366"
+                            android:textColor="@android:color/white"
+                            android:padding="12dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:layout_span="2"
+                            android:minWidth="80dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Bs.20"
+                            android:background="#003366"
+                            android:textColor="@android:color/white"
+                            android:padding="12dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:layout_span="2"
+                            android:minWidth="80dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Bs.10"
+                            android:background="#003366"
+                            android:textColor="@android:color/white"
+                            android:padding="12dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:layout_span="2"
+                            android:minWidth="80dp"/>
+                    </TableRow>
+
+                    <!-- Fila 2: Subtítulos (Desde/Hasta) -->
+                    <TableRow>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Desde"
+                            android:background="@android:color/white"
+                            android:padding="8dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:textColor="#003366"
+                            android:minWidth="70dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Hasta"
+                            android:background="@android:color/white"
+                            android:padding="8dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:textColor="#003366"
+                            android:minWidth="70dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Desde"
+                            android:background="@android:color/white"
+                            android:padding="8dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:textColor="#003366"
+                            android:minWidth="70dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Hasta"
+                            android:background="@android:color/white"
+                            android:padding="8dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:textColor="#003366"
+                            android:minWidth="70dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Desde"
+                            android:background="@android:color/white"
+                            android:padding="8dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:textColor="#003366"
+                            android:minWidth="70dp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Hasta"
+                            android:background="@android:color/white"
+                            android:padding="8dp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:textColor="#003366"
+                            android:minWidth="70dp"/>
+                    </TableRow>
+                </TableLayout>
+
+                <!-- Contenedor para filas dinámicas -->
+                <TableLayout
+                    android:id="@+id/tablaLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="*"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </ScrollView>
+    </HorizontalScrollView>
+
+</LinearLayout>
+
